@@ -1,9 +1,17 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-11-29T04:54:29.947425+09:00",
+  "fetched_at": "2026-11-29T16:01:25.376862+09:00",
   "starting_goalies": [],
   "injuries": [
+    {
+      "player": "A.J. Greer",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 6",
+      "status": "Injured Reserve",
+      "comment": "Nov 28: Greer (upper body) was placed on long-term injured reserve Saturday, according to Zach Cavanagh of The Sporting Tribune."
+    },
     {
       "player": "Leo Carlsson",
       "team": null,
@@ -11,14 +19,6 @@
       "estimated_return": "Dec 1",
       "status": "Injured Reserve",
       "comment": ""
-    },
-    {
-      "player": "A.J. Greer",
-      "team": null,
-      "position": "LW",
-      "estimated_return": "Dec 6",
-      "status": "Injured Reserve",
-      "comment": "Nov 2: Greer (upper body) was placed on injured reserve Monday."
     },
     {
       "player": "David Pastrnak",
@@ -149,28 +149,20 @@
       "comment": "Nov 21: Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday."
     },
     {
+      "player": "Martin Necas",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 1",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Nathan MacKinnon",
       "team": null,
       "position": "C",
       "estimated_return": "Feb 13",
       "status": "Injured Reserve",
       "comment": "Nov 28: MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site."
-    },
-    {
-      "player": "Martin Necas",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Nov 28",
-      "status": "Day-To-Day",
-      "comment": ""
-    },
-    {
-      "player": "Gavin Brindley",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 8",
-      "status": "Injured Reserve",
-      "comment": ""
     },
     {
       "player": "Josh Manson",
@@ -193,6 +185,14 @@
       "team": null,
       "position": "D",
       "estimated_return": "Nov 30",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Roope Hintz",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 1",
       "status": "Day-To-Day",
       "comment": ""
     },
@@ -224,9 +224,9 @@
       "player": "William Wallinder",
       "team": null,
       "position": "D",
-      "estimated_return": "Nov 28",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Dec 1",
+      "status": "Out",
+      "comment": "Nov 28: Wallinder (upper body) is expected to miss Saturday's game against Nashville, per Ansar Khan of MLive.com."
     },
     {
       "player": "Sam Montembeault",
@@ -245,12 +245,20 @@
       "comment": "Oct 14: Edvinsson (contract dispute) is on the Red Wings' injured, non-roster list, per the NHL media site Wednesday."
     },
     {
+      "player": "Colton Dach",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 1",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Filip Hallander",
       "team": null,
       "position": "C",
       "estimated_return": "Dec 17",
-      "status": "Out",
-      "comment": ""
+      "status": "Injured Reserve",
+      "comment": "Nov 28: Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
     },
     {
       "player": "Zach Hyman",
@@ -267,14 +275,6 @@
       "estimated_return": "Dec 1",
       "status": "Injured Reserve",
       "comment": "Oct 1: Regula (undisclosed) was designated for long-term injured reserve Thursday."
-    },
-    {
-      "player": "Matt Savoie",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 1",
-      "status": "Injured Reserve",
-      "comment": "Oct 1: Savoie (lower body) was shifted to long-term injured reserve Thursday."
     },
     {
       "player": "Frederik Andersen",
@@ -296,9 +296,9 @@
       "player": "Garnet Hathaway",
       "team": null,
       "position": "RW",
-      "estimated_return": "Dec 1",
+      "estimated_return": "Dec 19",
       "status": "Out",
-      "comment": ""
+      "comment": "Nov 28: Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday."
     },
     {
       "player": "Jonah Gadjovich",
@@ -389,14 +389,6 @@
       "comment": "Sep 29: ir-nr"
     },
     {
-      "player": "Declan Chisholm",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Nov 28",
-      "status": "Day-To-Day",
-      "comment": ""
-    },
-    {
       "player": "Anthony Mantha",
       "team": null,
       "position": "RW",
@@ -419,6 +411,14 @@
       "estimated_return": "Dec 12",
       "status": "Injured Reserve",
       "comment": "Nov 13: Casey (knee) was moved to long-term injured reserve on Friday, per PuckPedia."
+    },
+    {
+      "player": "Anthony Duclair",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 1",
+      "status": "Day-To-Day",
+      "comment": ""
     },
     {
       "player": "Kyle Palmieri",
@@ -456,7 +456,7 @@
       "player": "Pavel Dorofeyev",
       "team": null,
       "position": "RW",
-      "estimated_return": "Nov 28",
+      "estimated_return": "Nov 30",
       "status": "Injured Reserve",
       "comment": "Nov 24: Dorofeyev (lower body) will join the Rangers for their two-game road trip, Mollie Walker of the New York Post reports Tuesday."
     },
@@ -528,9 +528,17 @@
       "player": "Owen Tippett",
       "team": null,
       "position": "RW",
-      "estimated_return": "Nov 28",
-      "status": "Day-To-Day",
-      "comment": "Nov 28: Tippett (lower body) will be a game-time decision against the Islanders on Saturday, per Jackie Spiegel of The Philadelphia Inquirer."
+      "estimated_return": "Nov 30",
+      "status": "Out",
+      "comment": ""
+    },
+    {
+      "player": "Matvei Michkov",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Nov 30",
+      "status": "Out",
+      "comment": "Nov 28: Michkov will miss Saturday's game against the Islanders because of an illness."
     },
     {
       "player": "Nikita Grebenkin",
@@ -539,6 +547,14 @@
       "estimated_return": "Feb 13",
       "status": "Injured Reserve",
       "comment": "Oct 10: Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
+    },
+    {
+      "player": "Rickard Rakell",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Nov 30",
+      "status": "Out",
+      "comment": ""
     },
     {
       "player": "Egor Chinakhov",
@@ -621,6 +637,22 @@
       "comment": "Sep 28: Keyser (upper body) was placed on non-roster injured reserve by the Sharks on Monday, Curtis Pashelka of The San Jose Mercury News reports."
     },
     {
+      "player": "Bobby McMann",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 1",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Berkly Catton",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 1",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Philipp Grubauer",
       "team": null,
       "position": "G",
@@ -685,20 +717,36 @@
       "comment": "Sep 30: Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday."
     },
     {
-      "player": "Erik Cernak",
+      "player": "Nikita Kucherov",
       "team": null,
-      "position": "D",
-      "estimated_return": "Nov 28",
+      "position": "RW",
+      "estimated_return": "Dec 2",
       "status": "Day-To-Day",
-      "comment": ""
+      "comment": "Nov 28: Kucherov missed the third period of Saturday's 2-1 win over Florida because of an undisclosed injury, per Eduardo A. Encina of the Tampa Bay Times."
     },
     {
       "player": "Victor Hedman",
       "team": null,
       "position": "D",
-      "estimated_return": "Nov 28",
-      "status": "Day-To-Day",
-      "comment": "Nov 27: Hedman (undisclosed) didn't finish Friday's game versus the Senators, Benjamin Pierce of the Lightning's official site reports."
+      "estimated_return": "Dec 2",
+      "status": "Out",
+      "comment": "Nov 28: Hedman (undisclosed) will miss Saturday's game against Florida, per Gabby Shirley of the Lightning's official site."
+    },
+    {
+      "player": "Erik Cernak",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 2",
+      "status": "Out",
+      "comment": "Nov 28: Cernak (illness) won't play against Florida on Saturday, Gabby Shirley of the Lightning's official site reports."
+    },
+    {
+      "player": "Brandon Hagel",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 2",
+      "status": "Out",
+      "comment": "Nov 28: Hagel (undisclosed) won't play Saturday versus Florida, per Gabby Shirley of the Lightning's official site."
     },
     {
       "player": "Pontus Holmberg",
@@ -715,14 +763,6 @@
       "estimated_return": "Mar 30",
       "status": "Injured Reserve",
       "comment": "Nov 24: Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months."
-    },
-    {
-      "player": "Jack Roslovic",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Nov 28",
-      "status": "Day-To-Day",
-      "comment": "Nov 28: Roslovic (upper body) will be a game-time decision against Pittsburgh on Saturday, per Mark Masters of TSN."
     },
     {
       "player": "Chris Tanev",
@@ -789,6 +829,14 @@
       "comment": "Sep 29: ir-nr"
     },
     {
+      "player": "Mikhail Sergachev",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Nov 30",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Michael Carcone",
       "team": null,
       "position": "LW",
@@ -808,7 +856,7 @@
       "player": "Nick Schmaltz",
       "team": null,
       "position": "C",
-      "estimated_return": "Nov 30",
+      "estimated_return": "Dec 5",
       "status": "Injured Reserve",
       "comment": ""
     },
@@ -877,6 +925,22 @@
       "comment": "Sep 28: Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
     },
     {
+      "player": "Mark Stone",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Dec 1",
+      "status": "Out",
+      "comment": ""
+    },
+    {
+      "player": "Jakob Chychrun",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 1",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Jordan Kyrou",
       "team": null,
       "position": "RW",
@@ -891,6 +955,14 @@
       "estimated_return": "Dec 15",
       "status": "Injured Reserve",
       "comment": "Nov 24: Sandin (knee) has been cleared to start taking contact, Sammi Silber of The District Standard reports Tuesday."
+    },
+    {
+      "player": "Josh Morrissey",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Nov 30",
+      "status": "Out",
+      "comment": "Nov 28: Morrissey was scratched Saturday versus the Devils due to a lower-body injury, Ken Wiebe of The Winnipeg Free Press reports."
     },
     {
       "player": "Dylan DeMelo",
