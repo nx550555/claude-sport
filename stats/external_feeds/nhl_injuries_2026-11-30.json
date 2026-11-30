@@ -1,7 +1,7 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-11-30T05:21:59.945723+09:00",
+  "fetched_at": "2026-11-30T16:49:50.536485+09:00",
   "starting_goalies": [],
   "injuries": [
     {
@@ -21,20 +21,20 @@
       "comment": ""
     },
     {
+      "player": "Elias Lindholm",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 1",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "David Pastrnak",
       "team": null,
       "position": "RW",
       "estimated_return": "Dec 1",
       "status": "Out",
       "comment": ""
-    },
-    {
-      "player": "James Hagens",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Nov 29",
-      "status": "Injured Reserve",
-      "comment": "Nov 24: Hagens (back) is wearing a non-contact sweater ahead of Tuesday's practice, Steve Conroy of the Boston Herald reports."
     },
     {
       "player": "Zach Benson",
@@ -349,20 +349,20 @@
       "comment": "Nov 25: Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports."
     },
     {
+      "player": "Ivan Demidov",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Nov 30",
+      "status": "Injured Reserve",
+      "comment": "Nov 29: Demidov (anke) was a full participant in Sunday's practice, Arpon Basu of The Athletic reports."
+    },
+    {
       "player": "Kaiden Guhle",
       "team": null,
       "position": "D",
       "estimated_return": "Nov 30",
       "status": "Day-To-Day",
       "comment": ""
-    },
-    {
-      "player": "Ivan Demidov",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Nov 30",
-      "status": "Injured Reserve",
-      "comment": "Nov 25: Demidov is expected to travel to Vegas and join the Canadiens for practice Friday, Eric Engels of Sportsnet reports."
     },
     {
       "player": "Mike Matheson",
@@ -416,9 +416,9 @@
       "player": "Anthony Duclair",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 1",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Dec 30",
+      "status": "Injured Reserve",
+      "comment": "Nov 29: Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
     },
     {
       "player": "Kyle Palmieri",
@@ -875,6 +875,14 @@
       "estimated_return": "Feb 12",
       "status": "Injured Reserve",
       "comment": ""
+    },
+    {
+      "player": "Elias N. Pettersson",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 1",
+      "status": "Day-To-Day",
+      "comment": "Nov 29: Head coach Manny Malhotra said after Sunday's 4-3 overtime loss to the Bruins that Pettersson is dealing with an upper-body injury, and the defenseman will need to undergo some imaging, Canucks play-by-play announcer Brendan Batchelor reports."
     },
     {
       "player": "Filip Chytil",
