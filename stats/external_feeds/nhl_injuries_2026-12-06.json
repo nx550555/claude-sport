@@ -1,7 +1,7 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-06T05:18:27.013514+09:00",
+  "fetched_at": "2026-12-06T16:08:09.307230+09:00",
   "starting_goalies": [],
   "injuries": [
     {
@@ -25,8 +25,8 @@
       "team": null,
       "position": "D",
       "estimated_return": "Jan 4",
-      "status": "Out",
-      "comment": "Dec 4: Samuelsson (lower body) won't play Friday versus the Canucks and is slated to miss at least one month, Mike Harrington of The Buffalo News reports."
+      "status": "Injured Reserve",
+      "comment": ""
     },
     {
       "player": "Noah Ostlund",
@@ -56,8 +56,8 @@
       "player": "Brennan Othmann",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 5",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 8",
+      "status": "Out",
       "comment": ""
     },
     {
@@ -128,9 +128,17 @@
       "player": "Fedor Svechkov",
       "team": null,
       "position": "C",
-      "estimated_return": "Dec 5",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 7",
+      "status": "Out",
       "comment": ""
+    },
+    {
+      "player": "Mackenzie Blackwood",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Dec 14",
+      "status": "Out",
+      "comment": "Dec 5: Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday."
     },
     {
       "player": "Zachary L'Heureux",
@@ -139,14 +147,6 @@
       "estimated_return": "Dec 27",
       "status": "Injured Reserve",
       "comment": "Dec 1: L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denver Post reports Tuesday."
-    },
-    {
-      "player": "Martin Necas",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 8",
-      "status": "Out",
-      "comment": ""
     },
     {
       "player": "Nathan MacKinnon",
@@ -309,6 +309,14 @@
       "comment": "Sep 24: ir-nr"
     },
     {
+      "player": "Yakov Trenin",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 8",
+      "status": "Out",
+      "comment": "Dec 5: Trenin (lower body) won't play against Philadelphia on Saturday."
+    },
+    {
       "player": "Olli Maatta",
       "team": null,
       "position": "D",
@@ -355,6 +363,14 @@
       "estimated_return": "Jan 2",
       "status": "Injured Reserve",
       "comment": ""
+    },
+    {
+      "player": "Brett Pesce",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 7",
+      "status": "Day-To-Day",
+      "comment": "Dec 5: Pesce sustained an injury to his throat in Saturday's game versus the Penguins, and he was taken to the hospital after the contest, Amanda Stein of the Devils' official site reports."
     },
     {
       "player": "Amadeus Lombardi",
@@ -421,20 +437,20 @@
       "comment": ""
     },
     {
-      "player": "Pavel Dorofeyev",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 8",
-      "status": "Injured Reserve",
-      "comment": "Dec 5: Dorofeyev (lower body) was put on injured reserve Saturday, per Mollie Walker of the New York Post."
-    },
-    {
       "player": "Adam Fox",
       "team": null,
       "position": "D",
-      "estimated_return": "Dec 5",
-      "status": "Day-To-Day",
-      "comment": "Dec 4: Fox didn't participate in Friday's practice session due to an upper-body injury, Vince Z. Mercogliano of The Athletic reports."
+      "estimated_return": "Dec 7",
+      "status": "Out",
+      "comment": ""
+    },
+    {
+      "player": "Pavel Dorofeyev",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Dec 27",
+      "status": "Injured Reserve",
+      "comment": "Dec 5: Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
       "player": "Gabe Perreault",
@@ -493,12 +509,28 @@
       "comment": ""
     },
     {
+      "player": "Warren Foegele",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 12",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "William Eklund",
       "team": null,
       "position": "LW",
       "estimated_return": "Dec 27",
       "status": "Injured Reserve",
       "comment": "Dec 2: Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\" Andrew Wilimek of the Senators' official site reports."
+    },
+    {
+      "player": "Dan Vladar",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Dec 14",
+      "status": "Injured Reserve",
+      "comment": "Dec 5: Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports."
     },
     {
       "player": "Noel Acciari",
@@ -637,6 +669,14 @@
       "comment": "Sep 30: Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday."
     },
     {
+      "player": "Emil Lilleberg",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 12",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Sam O'Reilly",
       "team": null,
       "position": "RW",
@@ -704,9 +744,9 @@
       "player": "Gavin McKenna",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 5",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Dec 9",
+      "status": "Out",
+      "comment": "Dec 5: McKenna (upper body) won't play against Carolina on Saturday."
     },
     {
       "player": "Chris Tanev",
@@ -776,8 +816,8 @@
       "player": "Kailer Yamamoto",
       "team": null,
       "position": "RW",
-      "estimated_return": "Dec 5",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 10",
+      "status": "Out",
       "comment": ""
     },
     {
@@ -827,6 +867,14 @@
       "estimated_return": "Feb 12",
       "status": "Injured Reserve",
       "comment": ""
+    },
+    {
+      "player": "Jake DeBrusk",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 7",
+      "status": "Out",
+      "comment": "Dec 5: DeBrusk (lower body) won't play in Saturday's game against Dallas."
     },
     {
       "player": "Zeev Buium",
@@ -883,6 +931,14 @@
       "estimated_return": "Dec 21",
       "status": "Injured Reserve",
       "comment": "Sep 28: Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
+    },
+    {
+      "player": "Nic Dowd",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 8",
+      "status": "Out",
+      "comment": ""
     },
     {
       "player": "Mark Stone",
