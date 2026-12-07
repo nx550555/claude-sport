@@ -1,9 +1,17 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-07T05:19:50.616851+09:00",
+  "fetched_at": "2026-12-07T16:44:46.478631+09:00",
   "starting_goalies": [],
   "injuries": [
+    {
+      "player": "Tim Washe",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 8",
+      "status": "Day-To-Day",
+      "comment": "Dec 6: Washe was limited to one shift in the third period during Sunday's game against the Jets due to a cut on his leg, Zach Cavanagh of The Sporting Tribune reports."
+    },
     {
       "player": "Elias Lindholm",
       "team": null,
@@ -11,6 +19,14 @@
       "estimated_return": "Apr 1",
       "status": "Injured Reserve",
       "comment": "Dec 1: Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
+    },
+    {
+      "player": "Josh Norris",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 10",
+      "status": "Day-To-Day",
+      "comment": ""
     },
     {
       "player": "Mattias Samuelsson",
@@ -189,14 +205,6 @@
       "comment": ""
     },
     {
-      "player": "Simon Edvinsson",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Dec 9",
-      "status": "Injured Reserve",
-      "comment": "Dec 5: Edvinsson (not injury related) won't make his season debut Saturday versus Boston, per the NHL media site."
-    },
-    {
       "player": "Mason Appleton",
       "team": null,
       "position": "C",
@@ -211,6 +219,14 @@
       "estimated_return": "Dec 9",
       "status": "Injured Reserve",
       "comment": "Nov 22: Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick were traded to the Red Wings from the Canadiens on Sunday in exchange for Dylan Larkin, a 2028 second-round pick and a 2027 third-round pick."
+    },
+    {
+      "player": "Mattias Janmark",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 27",
+      "status": "Injured Reserve",
+      "comment": "Dec 6: Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint."
     },
     {
       "player": "Zach Hyman",
@@ -243,14 +259,6 @@
       "estimated_return": "Jan 30",
       "status": "Injured Reserve",
       "comment": "Sep 29: Andersen (knee) isn't expected back until \"maybe\" December, head coach Mike Babcock told NHL.com on Tuesday."
-    },
-    {
-      "player": "Mattias Janmark",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 27",
-      "status": "Injured Reserve",
-      "comment": "Sep 29: Janmark (undisclosed) does not have a timetable for his return from injury."
     },
     {
       "player": "Garnet Hathaway",
@@ -293,19 +301,27 @@
       "comment": ""
     },
     {
-      "player": "Kaiden Guhle",
+      "player": "Ivan Demidov",
       "team": null,
-      "position": "D",
+      "position": "RW",
       "estimated_return": "Dec 8",
       "status": "Out",
-      "comment": ""
+      "comment": "Dec 6: Head coach Martin St-Louis said after Sunday's game against the Senators that Demidov (undisclosed) is dealing with a minor injury and is considered day-to-day, Marco D'Amico of BPM Sports reports."
     },
     {
       "player": "Zack Bolduc",
       "team": null,
       "position": "RW",
-      "estimated_return": "Dec 6",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 14",
+      "status": "Out",
+      "comment": ""
+    },
+    {
+      "player": "Kaiden Guhle",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 8",
+      "status": "Out",
       "comment": ""
     },
     {
@@ -320,8 +336,8 @@
       "player": "Nino Niederreiter",
       "team": null,
       "position": "RW",
-      "estimated_return": "Dec 6",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 8",
+      "status": "Out",
       "comment": ""
     },
     {
@@ -440,9 +456,9 @@
       "player": "Warren Foegele",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 12",
+      "estimated_return": "Jan 18",
       "status": "Out",
-      "comment": ""
+      "comment": "Dec 6: Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday."
     },
     {
       "player": "William Eklund",
@@ -552,9 +568,9 @@
       "player": "Pavel Buchnevich",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 6",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Dec 8",
+      "status": "Out",
+      "comment": "Dec 6: Buchnevich (upper body) won't play against Nashville on Sunday, according to Lou Korac of NHL.com."
     },
     {
       "player": "Nikita Kucherov",
