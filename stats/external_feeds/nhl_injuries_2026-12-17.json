@@ -1,9 +1,17 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-17T05:59:40.416362+09:00",
+  "fetched_at": "2026-12-17T14:35:01.045393+09:00",
   "starting_goalies": [],
   "injuries": [
+    {
+      "player": "Jeff Malott",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 18",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
     {
       "player": "Troy Terry",
       "team": null,
@@ -125,6 +133,14 @@
       "comment": "Nov 23: Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
     },
     {
+      "player": "Trent Miner",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Sep 15",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Logan O'Connor",
       "team": null,
       "position": "RW",
@@ -221,6 +237,14 @@
       "comment": "Nov 22: Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick were traded to the Red Wings from the Canadiens on Sunday in exchange for Dylan Larkin, a 2028 second-round pick and a 2027 third-round pick."
     },
     {
+      "player": "Frederik Andersen",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Jan 30",
+      "status": "Injured Reserve",
+      "comment": "Dec 16: Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
+    },
+    {
       "player": "Trent Frederic",
       "team": null,
       "position": "C",
@@ -251,14 +275,6 @@
       "estimated_return": "Dec 17",
       "status": "Injured Reserve",
       "comment": "Nov 28: Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
-    },
-    {
-      "player": "Frederik Andersen",
-      "team": null,
-      "position": "G",
-      "estimated_return": "Jan 30",
-      "status": "Injured Reserve",
-      "comment": "Sep 29: Andersen (knee) isn't expected back until \"maybe\" December, head coach Mike Babcock told NHL.com on Tuesday."
     },
     {
       "player": "Matthew Tkachuk",
@@ -459,14 +475,6 @@
       "estimated_return": "Dec 27",
       "status": "Injured Reserve",
       "comment": "Dec 2: Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\" Andrew Wilimek of the Senators' official site reports."
-    },
-    {
-      "player": "Porter Martone",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 16",
-      "status": "Day-To-Day",
-      "comment": "Dec 16: Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports."
     },
     {
       "player": "Dan Vladar",
@@ -725,6 +733,22 @@
       "comment": ""
     },
     {
+      "player": "Elias Pettersson",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 19",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Tom Willander",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 19",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Jake DeBrusk",
       "team": null,
       "position": "LW",
@@ -776,8 +800,8 @@
       "player": "Victor Olofsson",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 16",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 18",
+      "status": "Out",
       "comment": ""
     },
     {
