@@ -1,15 +1,15 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-18T02:53:28.587450+09:00",
+  "fetched_at": "2026-12-18T13:59:41.418904+09:00",
   "starting_goalies": [],
   "injuries": [
     {
       "player": "Jeff Malott",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 18",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 27",
+      "status": "Injured Reserve",
       "comment": ""
     },
     {
@@ -33,8 +33,8 @@
       "team": null,
       "position": "D",
       "estimated_return": "Jan 1",
-      "status": "Out",
-      "comment": "Dec 15: Lindholm (upper body) is expected to miss multiple weeks, per Scott McLaughlin of WEEI."
+      "status": "Injured Reserve",
+      "comment": "Dec 17: Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site."
     },
     {
       "player": "Nikita Zadorov",
@@ -43,14 +43,6 @@
       "estimated_return": "Feb 13",
       "status": "Injured Reserve",
       "comment": "Dec 12: Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site."
-    },
-    {
-      "player": "David Pastrnak",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 17",
-      "status": "Injured Reserve",
-      "comment": ""
     },
     {
       "player": "Elias Lindholm",
@@ -75,14 +67,6 @@
       "estimated_return": "Jan 2",
       "status": "Injured Reserve",
       "comment": "Nov 27: Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports."
-    },
-    {
-      "player": "Jonathan Huberdeau",
-      "team": null,
-      "position": "LW",
-      "estimated_return": "Dec 17",
-      "status": "Day-To-Day",
-      "comment": "Dec 16: The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports."
     },
     {
       "player": "Brennan Othmann",
@@ -197,6 +181,22 @@
       "comment": "Dec 7: Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports."
     },
     {
+      "player": "Nate Danielson",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 18",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "John Gibson",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Dec 18",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Sam Montembeault",
       "team": null,
       "position": "G",
@@ -213,14 +213,6 @@
       "comment": ""
     },
     {
-      "player": "John Gibson",
-      "team": null,
-      "position": "G",
-      "estimated_return": "Dec 17",
-      "status": "Day-To-Day",
-      "comment": ""
-    },
-    {
       "player": "Mason Appleton",
       "team": null,
       "position": "C",
@@ -229,20 +221,12 @@
       "comment": "Dec 4: Appleton (undisclosed) was placed on injured reserve Friday."
     },
     {
-      "player": "Frederik Andersen",
-      "team": null,
-      "position": "G",
-      "estimated_return": "Jan 30",
-      "status": "Injured Reserve",
-      "comment": "Dec 16: Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
-    },
-    {
       "player": "Trent Frederic",
       "team": null,
       "position": "C",
-      "estimated_return": "Dec 17",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Dec 27",
+      "status": "Injured Reserve",
+      "comment": "Dec 17: Frederic (undisclosed) was put on injured reserve Thursday."
     },
     {
       "player": "Mattias Janmark",
@@ -250,7 +234,15 @@
       "position": "C",
       "estimated_return": "Dec 27",
       "status": "Injured Reserve",
-      "comment": "Dec 6: Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint."
+      "comment": "Dec 17: Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve."
+    },
+    {
+      "player": "Frederik Andersen",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Jan 30",
+      "status": "Injured Reserve",
+      "comment": "Dec 16: Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
     },
     {
       "player": "Zach Hyman",
@@ -296,8 +288,8 @@
       "player": "Ivan Demidov",
       "team": null,
       "position": "RW",
-      "estimated_return": "Dec 18",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 22",
+      "status": "Out",
       "comment": ""
     },
     {
@@ -306,15 +298,15 @@
       "position": "D",
       "estimated_return": "Dec 22",
       "status": "Injured Reserve",
-      "comment": "Dec 12: Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic."
+      "comment": "Dec 17: Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
     },
     {
       "player": "Chris Kreider",
       "team": null,
       "position": "LW",
-      "estimated_return": "Jan 2",
+      "estimated_return": "Dec 22",
       "status": "Injured Reserve",
-      "comment": "Dec 10: Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia."
+      "comment": "Dec 17: Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports."
     },
     {
       "player": "Brett Pesce",
@@ -405,14 +397,6 @@
       "comment": "Sep 29: ir-nr"
     },
     {
-      "player": "Adam Sykora",
-      "team": null,
-      "position": "LW",
-      "estimated_return": "Jan 25",
-      "status": "Injured Reserve",
-      "comment": ""
-    },
-    {
       "player": "Warren Foegele",
       "team": null,
       "position": "LW",
@@ -435,6 +419,14 @@
       "estimated_return": "Jan 3",
       "status": "Injured Reserve",
       "comment": "Dec 7: Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
+    },
+    {
+      "player": "Blake Lizotte",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 18",
+      "status": "Out",
+      "comment": ""
     },
     {
       "player": "Owen Pickering",
@@ -501,14 +493,6 @@
       "comment": "Dec 2: Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months."
     },
     {
-      "player": "Robert Thomas",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 17",
-      "status": "Day-To-Day",
-      "comment": "Dec 16: Thomas (lower body) will travel with the Blues and might be an option for Thursday's game in Boston, per Lou Korac of NHL.com."
-    },
-    {
       "player": "Tyler Tucker",
       "team": null,
       "position": "D",
@@ -525,20 +509,12 @@
       "comment": "Dec 7: General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
     },
     {
-      "player": "Nikita Kucherov",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 17",
-      "status": "Day-To-Day",
-      "comment": ""
-    },
-    {
       "player": "Andrei Vasilevskiy",
       "team": null,
       "position": "G",
-      "estimated_return": "Dec 17",
-      "status": "Day-To-Day",
-      "comment": "Dec 15: Vasilevskiy was dealing with an undisclosed issue prior to Tuesday's game versus the Penguins before it was determined he couldn't play after one period, Gabby Shirley of the Lightning's official site reports."
+      "estimated_return": "Dec 19",
+      "status": "Out",
+      "comment": ""
     },
     {
       "player": "Emil Lilleberg",
@@ -611,14 +587,6 @@
       "estimated_return": "Dec 30",
       "status": "Injured Reserve",
       "comment": "Sep 29: ir-nr"
-    },
-    {
-      "player": "Mikhail Sergachev",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Dec 26",
-      "status": "Injured Reserve",
-      "comment": "Nov 30: Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site."
     },
     {
       "player": "Michael Carcone",
@@ -709,20 +677,20 @@
       "comment": ""
     },
     {
+      "player": "Boone Jenner",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 28",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Jakob Chychrun",
       "team": null,
       "position": "D",
-      "estimated_return": "Dec 17",
+      "estimated_return": "Dec 19",
       "status": "Injured Reserve",
       "comment": "Nov 30: Chychrun (upper body) was placed on injured reserve Monday."
-    },
-    {
-      "player": "Jordan Kyrou",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 17",
-      "status": "Injured Reserve",
-      "comment": "Nov 27: Kyrou (upper body) was put on injured reserve Friday."
     },
     {
       "player": "Dylan DeMelo",
