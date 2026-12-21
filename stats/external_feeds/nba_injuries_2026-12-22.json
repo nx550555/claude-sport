@@ -1,0 +1,14 @@
+{
+  "source": "https://www.rotowire.com/basketball/injury-report.php",
+  "fetched_at": "2026-12-22T06:00:36.041478+09:00",
+  "injuries": [
+    {
+      "player": "Team",
+      "team": "Pos",
+      "position": "Injury",
+      "injury": "Status",
+      "status": "Est. Return",
+      "estimated_return": null
+    }
+  ]
+}
