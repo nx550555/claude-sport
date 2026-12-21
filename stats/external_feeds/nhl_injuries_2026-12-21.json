@@ -1,9 +1,17 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-21T02:09:53.876138+09:00",
+  "fetched_at": "2026-12-21T14:10:56.282238+09:00",
   "starting_goalies": [],
   "injuries": [
+    {
+      "player": "Ryan Poehling",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 22",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
     {
       "player": "Jeff Malott",
       "team": null,
@@ -61,12 +69,28 @@
       "comment": "Dec 1: Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
     },
     {
+      "player": "Beck Malenstyn",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 22",
+      "status": "Day-To-Day",
+      "comment": "Dec 20: Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday."
+    },
+    {
+      "player": "Jiri Kulich",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 26",
+      "status": "Out",
+      "comment": "Dec 20: Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports."
+    },
+    {
       "player": "Jason Zucker",
       "team": null,
       "position": "LW",
       "estimated_return": "Jan 9",
-      "status": "Out",
-      "comment": "Dec 20: Zucker (upper body) is week-to-week, per Heather Engel of NHL.com on Sunday."
+      "status": "Injured Reserve",
+      "comment": ""
     },
     {
       "player": "Mattias Samuelsson",
@@ -165,14 +189,6 @@
       "comment": ""
     },
     {
-      "player": "Nathan MacKinnon",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 20",
-      "status": "Injured Reserve",
-      "comment": "Dec 15: MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports."
-    },
-    {
       "player": "Josh Manson",
       "team": null,
       "position": "D",
@@ -181,28 +197,20 @@
       "comment": "Dec 8: Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports."
     },
     {
-      "player": "Mikko Rantanen",
+      "player": "Tyler Myers",
       "team": null,
-      "position": "RW",
+      "position": "D",
       "estimated_return": "Dec 22",
       "status": "Out",
       "comment": ""
     },
     {
-      "player": "Tyler Myers",
+      "player": "Mikko Rantanen",
       "team": null,
-      "position": "D",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
+      "position": "RW",
+      "estimated_return": "Jan 15",
+      "status": "Injured Reserve",
       "comment": ""
-    },
-    {
-      "player": "Nils Lundkvist",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
-      "comment": "Dec 19: Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site."
     },
     {
       "player": "Tyler Seguin",
@@ -229,18 +237,10 @@
       "comment": "Dec 7: Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports."
     },
     {
-      "player": "Lian Bichsel",
+      "player": "Ben Chiarot",
       "team": null,
       "position": "D",
       "estimated_return": "Dec 22",
-      "status": "Injured Reserve",
-      "comment": "Dec 7: Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports."
-    },
-    {
-      "player": "Nate Danielson",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 20",
       "status": "Day-To-Day",
       "comment": ""
     },
@@ -264,8 +264,8 @@
       "player": "Shakir Mukhamadullin",
       "team": null,
       "position": "D",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 27",
+      "status": "Out",
       "comment": ""
     },
     {
@@ -357,14 +357,6 @@
       "comment": "Dec 11: Pesce (throat) was moved from regular IR to long-term injured reserve Friday."
     },
     {
-      "player": "Cody Glass",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 26",
-      "status": "Injured Reserve",
-      "comment": ""
-    },
-    {
       "player": "Johnathan Kovacevic",
       "team": null,
       "position": "D",
@@ -373,28 +365,36 @@
       "comment": "Dec 4: Kovacevic (ankle) was moved to long-term injured reserve Friday."
     },
     {
+      "player": "Ilya Sorokin",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Dec 22",
+      "status": "Day-To-Day",
+      "comment": "Dec 20: Sorokin (undisclosed) left Sunday's 4-3 overtime win over the Rangers in the third period, and there was no update on his status after the game, according to Stefen Rosner of NHL.com."
+    },
+    {
+      "player": "Mitchell Chaffee",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Dec 30",
+      "status": "Out",
+      "comment": "Dec 20: Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday."
+    },
+    {
+      "player": "Bo Horvat",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Jan 20",
+      "status": "Out",
+      "comment": "Dec 20: Horvat (lower body) will be out for 4-6 weeks, the Islanders announced Sunday."
+    },
+    {
       "player": "Ryan Pulock",
       "team": null,
       "position": "D",
       "estimated_return": "Dec 26",
       "status": "Injured Reserve",
       "comment": "Dec 19: Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19."
-    },
-    {
-      "player": "Bo Horvat",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
-      "comment": "Dec 19: Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.com reports."
-    },
-    {
-      "player": "Mitchell Chaffee",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
-      "comment": "Dec 18: Chaffee (lower body) won't return to Friday's game versus the Golden Knights."
     },
     {
       "player": "Anthony Duclair",
@@ -411,14 +411,6 @@
       "estimated_return": "Sep 15",
       "status": "Injured Reserve",
       "comment": "Nov 27: Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
-    },
-    {
-      "player": "Sean Durzi",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
-      "comment": "Dec 19: Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic."
     },
     {
       "player": "Eeli Tolvanen",
@@ -528,9 +520,9 @@
       "player": "Yaroslav Askarov",
       "team": null,
       "position": "G",
-      "estimated_return": "Dec 22",
-      "status": "Day-To-Day",
-      "comment": "Dec 20: Askarov sustained an apparent hand injury versus the Canucks on Saturday, and there was no update on his status after the contest, Curtis Pashelka of The San Jose Mercury News reports."
+      "estimated_return": "Dec 28",
+      "status": "Injured Reserve",
+      "comment": "Dec 20: Askarov (hand) was placed on injured reserve Sunday, per Curtis Pashelka of The San Jose Mercury News."
     },
     {
       "player": "Igor Chernyshov",
@@ -616,7 +608,7 @@
       "player": "Brandon Hagel",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 20",
+      "estimated_return": "Dec 22",
       "status": "Injured Reserve",
       "comment": "Dec 5: Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
     },
@@ -773,20 +765,28 @@
       "comment": "Nov 30: Chychrun (upper body) was placed on injured reserve Monday."
     },
     {
+      "player": "Elias Salomonsson",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 22",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Kyle Connor",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 22",
+      "status": "Day-To-Day",
+      "comment": "Dec 20: Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press."
+    },
+    {
       "player": "Nico Daws",
       "team": null,
       "position": "G",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
-      "comment": "Dec 19: Although Daws entered Saturday's 4-2 win over Dallas in the third period to replace Stuart Skinner (illness), Daws is also dealing with an illness."
-    },
-    {
-      "player": "Stuart Skinner",
-      "team": null,
-      "position": "G",
-      "estimated_return": "Dec 20",
-      "status": "Day-To-Day",
-      "comment": "Dec 19: Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press."
+      "estimated_return": "Dec 26",
+      "status": "Out",
+      "comment": "Dec 20: Head coach Scott Arniel said Sunday that he doesn't think Daws (illness/undisclosed) will travel with the team for Tuesday's game in Nashville, Ken Wiebe of The Winnipeg Free Press reports."
     },
     {
       "player": "Dylan DeMelo",
