@@ -1,7 +1,7 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-23T04:06:34.860868+09:00",
+  "fetched_at": "2026-12-23T14:45:58.675636+09:00",
   "starting_goalies": [],
   "injuries": [
     {
@@ -197,10 +197,26 @@
       "comment": "Dec 8: Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports."
     },
     {
+      "player": "Dmitri Voronkov",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 26",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Jason Robertson",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 27",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Tyler Seguin",
       "team": null,
       "position": "C",
-      "estimated_return": "Jan 12",
+      "estimated_return": "Jan 17",
       "status": "Injured Reserve",
       "comment": "Dec 22: Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday."
     },
@@ -208,7 +224,7 @@
       "player": "Mikko Rantanen",
       "team": null,
       "position": "RW",
-      "estimated_return": "Jan 15",
+      "estimated_return": "Jan 17",
       "status": "Injured Reserve",
       "comment": ""
     },
@@ -480,8 +496,8 @@
       "player": "Owen Tippett",
       "team": null,
       "position": "RW",
-      "estimated_return": "Dec 27",
-      "status": "Day-To-Day",
+      "estimated_return": "Jan 7",
+      "status": "Injured Reserve",
       "comment": ""
     },
     {
@@ -573,6 +589,22 @@
       "comment": "Sep 27: Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
     },
     {
+      "player": "Michael Misa",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 26",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Ivar Stenberg",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 26",
+      "status": "Out",
+      "comment": ""
+    },
+    {
       "player": "Yaroslav Askarov",
       "team": null,
       "position": "G",
@@ -595,6 +627,14 @@
       "estimated_return": "Jan 1",
       "status": "Injured Reserve",
       "comment": "Nov 15: Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
+    },
+    {
+      "player": "Ryker Evans",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 29",
+      "status": "Day-To-Day",
+      "comment": ""
     },
     {
       "player": "Mackie Samoskevich",
@@ -800,8 +840,8 @@
       "player": "Victor Olofsson",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 22",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 26",
+      "status": "Out",
       "comment": ""
     },
     {
