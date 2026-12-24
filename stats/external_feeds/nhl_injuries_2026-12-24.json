@@ -1,7 +1,7 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-24T03:56:20.945840+09:00",
+  "fetched_at": "2026-12-24T14:49:18.603876+09:00",
   "starting_goalies": [],
   "injuries": [
     {
@@ -602,7 +602,7 @@
       "position": "LW",
       "estimated_return": "Dec 26",
       "status": "Day-To-Day",
-      "comment": ""
+      "comment": "Dec 23: Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday."
     },
     {
       "player": "Michael Misa",
