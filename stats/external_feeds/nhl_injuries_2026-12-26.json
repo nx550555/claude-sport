@@ -1,7 +1,7 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-26T03:39:39.624840+09:00",
+  "fetched_at": "2026-12-26T14:35:12.491070+09:00",
   "starting_goalies": [],
   "injuries": [
     {
@@ -99,6 +99,14 @@
       "estimated_return": "Dec 26",
       "status": "Injured Reserve",
       "comment": "Dec 18: Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
+    },
+    {
+      "player": "Matt Grzelcyk",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 28",
+      "status": "Injured Reserve",
+      "comment": "Oct 13: Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
     },
     {
       "player": "Zayne Parekh",
@@ -309,6 +317,14 @@
       "comment": "Nov 28: Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
     },
     {
+      "player": "Jonah Gadjovich",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Jan 24",
+      "status": "Injured Reserve",
+      "comment": "Nov 19: Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+    },
+    {
       "player": "Kevin Fiala",
       "team": null,
       "position": "LW",
@@ -413,6 +429,14 @@
       "comment": "Nov 27: Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
     },
     {
+      "player": "Alexander Romanov",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Apr 8",
+      "status": "Injured Reserve",
+      "comment": ""
+    },
+    {
       "player": "Eeli Tolvanen",
       "team": null,
       "position": "RW",
@@ -421,12 +445,36 @@
       "comment": "Dec 10: Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
     },
     {
+      "player": "Oliver Bjorkstrand",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Jan 30",
+      "status": "Injured Reserve",
+      "comment": "Nov 21: Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+    },
+    {
       "player": "Alberts Smits",
       "team": null,
       "position": "D",
       "estimated_return": "Jan 30",
       "status": "Injured Reserve",
       "comment": "Nov 21: Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+    },
+    {
+      "player": "Joe Veleno",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 27",
+      "status": "Injured Reserve",
+      "comment": "Nov 20: Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+    },
+    {
+      "player": "Igor Shesterkin",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Sep 15",
+      "status": "Injured Reserve",
+      "comment": "Oct 11: Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
     },
     {
       "player": "Aidan Thompson",
@@ -475,6 +523,14 @@
       "estimated_return": "Jan 3",
       "status": "Injured Reserve",
       "comment": "Dec 7: Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
+    },
+    {
+      "player": "Nikita Grebenkin",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Feb 13",
+      "status": "Injured Reserve",
+      "comment": "Oct 10: Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
     },
     {
       "player": "Evgeni Malkin",
@@ -531,6 +587,14 @@
       "estimated_return": "Dec 26",
       "status": "Injured Reserve",
       "comment": ""
+    },
+    {
+      "player": "Ryan Graves",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Jan 31",
+      "status": "Injured Reserve",
+      "comment": "Sep 27: Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
     },
     {
       "player": "Ivar Stenberg",
@@ -605,6 +669,14 @@
       "comment": "Dec 7: General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
     },
     {
+      "player": "Torey Krug",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Jul 1",
+      "status": "Injured Reserve",
+      "comment": "Oct 12: Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
+    },
+    {
       "player": "Brandon Hagel",
       "team": null,
       "position": "LW",
@@ -653,12 +725,28 @@
       "comment": "Dec 19: Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday."
     },
     {
+      "player": "Miles Wood",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Jan 30",
+      "status": "Injured Reserve",
+      "comment": "Oct 28: Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+    },
+    {
       "player": "Marshall Rifai",
       "team": null,
       "position": "D",
       "estimated_return": "Jan 2",
       "status": "Injured Reserve",
       "comment": ""
+    },
+    {
+      "player": "Max Domi",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Sep 15",
+      "status": "Injured Reserve",
+      "comment": "Sep 30: Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
     },
     {
       "player": "Elvis Merzlikins",
@@ -741,6 +829,14 @@
       "comment": "Sep 29: ir-nr"
     },
     {
+      "player": "Thatcher Demko",
+      "team": null,
+      "position": "G",
+      "estimated_return": "Dec 26",
+      "status": "Injured Reserve",
+      "comment": "Sep 28: Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
+    },
+    {
       "player": "Rasmus Andersson",
       "team": null,
       "position": "D",
@@ -784,8 +880,16 @@
       "player": "Nico Daws",
       "team": null,
       "position": "G",
-      "estimated_return": "Dec 26",
-      "status": "Day-To-Day",
+      "estimated_return": "Dec 28",
+      "status": "Injured Reserve",
+      "comment": ""
+    },
+    {
+      "player": "Gabriel Vilardi",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 31",
+      "status": "Injured Reserve",
       "comment": ""
     },
     {
@@ -797,20 +901,20 @@
       "comment": ""
     },
     {
-      "player": "Tyrel Bauer",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Dec 26",
-      "status": "Injured Reserve",
-      "comment": "Dec 22: Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports."
-    },
-    {
       "player": "Dylan DeMelo",
       "team": null,
       "position": "D",
       "estimated_return": "Dec 26",
       "status": "Injured Reserve",
       "comment": "Dec 10: DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports."
+    },
+    {
+      "player": "Nick Bjugstad",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Mar 11",
+      "status": "Injured Reserve",
+      "comment": "Oct 23: Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
     }
   ]
 }
