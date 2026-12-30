@@ -2,7 +2,7 @@
   "league": "nrl",
   "source": "https://www.nrl.com/ladder/",
   "strategy": "playwright_nrl",
-  "fetched_at": "2026-12-30T04:51:32.781224+09:00",
+  "fetched_at": "2026-12-30T14:57:13.604395+09:00",
   "team_count": 18,
   "teams": [
     {
