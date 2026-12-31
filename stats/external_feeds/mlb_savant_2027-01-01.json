@@ -1,0 +1,8 @@
+{
+  "source_batting": "https://baseballsavant.mlb.com/leaderboard/expected_statistics?type=batter-team&year=2027&position=&team=&filter=&min=q&csv=true",
+  "source_pitching": "https://baseballsavant.mlb.com/leaderboard/expected_statistics?type=pitcher-team&year=2027&position=&team=&filter=&min=q&csv=true",
+  "fetched_at": "2027-01-01T04:47:57.836162+09:00",
+  "year": "2027",
+  "teams": [],
+  "team_count": 0
+}
