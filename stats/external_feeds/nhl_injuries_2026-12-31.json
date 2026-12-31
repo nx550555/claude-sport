@@ -1,7 +1,7 @@
 {
   "source_goalies": "https://www.dailyfaceoff.com/starting-goalies/ (often blocked, WebSearch fallback)",
   "source_injuries": "https://www.espn.com/nhl/injuries",
-  "fetched_at": "2026-12-31T04:22:10.215078+09:00",
+  "fetched_at": "2026-12-31T14:58:35.030063+09:00",
   "starting_goalies": [],
   "injuries": [
     {
@@ -40,7 +40,7 @@
       "player": "Will Borgen",
       "team": null,
       "position": "D",
-      "estimated_return": "Dec 30",
+      "estimated_return": "Jan 2",
       "status": "Injured Reserve",
       "comment": "Dec 26: Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
     },
@@ -69,20 +69,20 @@
       "comment": "Dec 1: Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
     },
     {
+      "player": "Josh Norris",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Jan 28",
+      "status": "Injured Reserve",
+      "comment": "Dec 30: Norris (lower body) was put on injured reserve Wednesday, per Rachel Lenzi of The Buffalo News."
+    },
+    {
       "player": "Jack Quinn",
       "team": null,
       "position": "RW",
       "estimated_return": "Jan 2",
       "status": "Out",
       "comment": "Dec 30: Quinn (undisclosed) will miss Wednesday's game against Florida, per Mike Harrington of The Buffalo News."
-    },
-    {
-      "player": "Josh Norris",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Jan 28",
-      "status": "Out",
-      "comment": "Dec 28: Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The Athletic reports."
     },
     {
       "player": "Mattias Samuelsson",
@@ -121,8 +121,8 @@
       "team": null,
       "position": "RW",
       "estimated_return": "Jan 1",
-      "status": "Out",
-      "comment": "Dec 29: Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio."
+      "status": "Day-To-Day",
+      "comment": ""
     },
     {
       "player": "Bowen Byram",
@@ -160,7 +160,7 @@
       "player": "Dmitri Voronkov",
       "team": null,
       "position": "LW",
-      "estimated_return": "Jan 2",
+      "estimated_return": "Jan 7",
       "status": "Out",
       "comment": ""
     },
@@ -169,8 +169,8 @@
       "team": null,
       "position": "G",
       "estimated_return": "Dec 31",
-      "status": "Out",
-      "comment": "Dec 27: DeSmith (personal) Robert Tiffin of NHL.com in Sunday's road clash against the Canadiens and is expected to miss the Stars' two-game road trip, per Robert Tiffin."
+      "status": "Day-To-Day",
+      "comment": ""
     },
     {
       "player": "Jason Robertson",
@@ -285,6 +285,14 @@
       "comment": "Nov 19: Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
     },
     {
+      "player": "Quinton Byfield",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Jan 2",
+      "status": "Out",
+      "comment": "Dec 30: Byfield (undisclosed) won't play Wednesday versus the Maple Leafs."
+    },
+    {
       "player": "Mikey Anderson",
       "team": null,
       "position": "D",
@@ -296,7 +304,7 @@
       "player": "Darcy Kuemper",
       "team": null,
       "position": "G",
-      "estimated_return": "Dec 30",
+      "estimated_return": "Jan 2",
       "status": "Injured Reserve",
       "comment": "Dec 18: Kuemper (undisclosed) was placed on injured reserve Friday."
     },
@@ -349,6 +357,14 @@
       "comment": "Dec 17: Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
     },
     {
+      "player": "Ross Colton",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Jan 1",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Mavrik Bourque",
       "team": null,
       "position": "C",
@@ -360,16 +376,16 @@
       "player": "Anton Silaev",
       "team": null,
       "position": "D",
-      "estimated_return": "Jan 1",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Jan 7",
+      "status": "Injured Reserve",
+      "comment": "Dec 30: Silaev has been diagnosed with a concussion and placed on injured reserve, the team announced Wednesday."
     },
     {
       "player": "Luke Hughes",
       "team": null,
       "position": "D",
       "estimated_return": "Jan 1",
-      "status": "Out",
+      "status": "Day-To-Day",
       "comment": ""
     },
     {
@@ -379,6 +395,30 @@
       "estimated_return": "Jan 30",
       "status": "Injured Reserve",
       "comment": "Dec 27: Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday."
+    },
+    {
+      "player": "Ryan Pulock",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Jan 13",
+      "status": "Out",
+      "comment": "Dec 30: Pulock sustained a shoulder injury Wednesday versus the Capitals and could require season-ending surgery, Andrew Gross of Newsday reports."
+    },
+    {
+      "player": "Victor Eklund",
+      "team": null,
+      "position": "RW",
+      "estimated_return": "Jan 2",
+      "status": "Day-To-Day",
+      "comment": "Dec 30: Eklund sustained an upper-body injury and exited Wednesday's game as a result."
+    },
+    {
+      "player": "Ben Hutton",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Jan 2",
+      "status": "Day-To-Day",
+      "comment": "Dec 30: Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington."
     },
     {
       "player": "Bo Horvat",
@@ -553,7 +593,7 @@
       "team": null,
       "position": "C",
       "estimated_return": "Jan 1",
-      "status": "Out",
+      "status": "Day-To-Day",
       "comment": ""
     },
     {
@@ -605,12 +645,28 @@
       "comment": "Oct 12: Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
     },
     {
+      "player": "Jake Guentzel",
+      "team": null,
+      "position": "C",
+      "estimated_return": "Dec 31",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Brandon Hagel",
       "team": null,
       "position": "LW",
       "estimated_return": "Dec 31",
-      "status": "Out",
-      "comment": "Dec 29: Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site."
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Charle-Edouard D'Astous",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 31",
+      "status": "Day-To-Day",
+      "comment": ""
     },
     {
       "player": "Sam O'Reilly",
@@ -627,22 +683,6 @@
       "estimated_return": "Jan 9",
       "status": "Injured Reserve",
       "comment": ""
-    },
-    {
-      "player": "Charle-Edouard D'Astous",
-      "team": null,
-      "position": "D",
-      "estimated_return": "Dec 31",
-      "status": "Out",
-      "comment": ""
-    },
-    {
-      "player": "Jake Guentzel",
-      "team": null,
-      "position": "C",
-      "estimated_return": "Dec 31",
-      "status": "Out",
-      "comment": "Dec 28: Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightning's official site reports."
     },
     {
       "player": "Emil Lilleberg",
@@ -667,6 +707,14 @@
       "estimated_return": "Mar 30",
       "status": "Injured Reserve",
       "comment": "Nov 24: Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months."
+    },
+    {
+      "player": "Nick Paul",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Jan 2",
+      "status": "Day-To-Day",
+      "comment": "Dec 30: Paul (lower body) won't return to Wednesday's game versus the Kings."
     },
     {
       "player": "Miles Wood",
@@ -725,12 +773,20 @@
       "comment": ""
     },
     {
+      "player": "Elias N. Pettersson",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Jan 2",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Arshdeep Bains",
       "team": null,
       "position": "LW",
-      "estimated_return": "Dec 30",
-      "status": "Day-To-Day",
-      "comment": ""
+      "estimated_return": "Jan 2",
+      "status": "Out",
+      "comment": "Dec 30: Bains (upper body) won't play Wednesday versus the Kraken, Canucks play-by-play announcer Brendan Batchelor reports."
     },
     {
       "player": "Cole Reinhardt",
@@ -797,19 +853,27 @@
       "comment": "Sep 28: Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
     },
     {
+      "player": "Rasmus Andersson",
+      "team": null,
+      "position": "D",
+      "estimated_return": "Dec 31",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
+      "player": "Victor Olofsson",
+      "team": null,
+      "position": "LW",
+      "estimated_return": "Dec 31",
+      "status": "Day-To-Day",
+      "comment": ""
+    },
+    {
       "player": "Brett Howden",
       "team": null,
       "position": "C",
       "estimated_return": "Jan 7",
       "status": "Injured Reserve",
-      "comment": ""
-    },
-    {
-      "player": "Jordan Kyrou",
-      "team": null,
-      "position": "RW",
-      "estimated_return": "Dec 30",
-      "status": "Day-To-Day",
       "comment": ""
     },
     {
